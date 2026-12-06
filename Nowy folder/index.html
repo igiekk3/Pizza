@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallak Pizza – Łęczna</title>
+  <meta name="description" content="Gallak Pizza w Łęcznej – pizza z pieca opalanego drewnem, ciasto dojrzewające 48 godzin. Zamów telefonicznie lub odwiedź nas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#top">Gallak <span>Pizza</span></a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#menu">Menu</a>
+      <a href="#jak-robimy">Jak robimy</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#o-nas">O nas</a>
+      <a href="#kontakt">Kontakt</a>
+      <a class="btn btn-small" href="tel:+48815550123">Zadzwoń</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="script">Benvenuti!</p>
+        <p class="eyebrow">Autentyczna pizza w Łęcznej</p>
+        <h1>Prawdziwa włoska pizza,<br>prosto z drewnianego pieca</h1>
+        <p class="lead">Ciasto dojrzewa 48 godzin, sos z pomidorów San Marzano, mozzarella fior di latte.</p>
+        <div class="hero-actions">
+          <a class="btn" href="tel:+48815550123">Zamów: 81 555 01 23</a>
+          <a class="btn btn-outline" href="#menu">Zobacz menu</a>
+        </div>
+      </div>
+      <div class="hero-art" id="hero-art" aria-hidden="true"></div>
+      <span class="float f1">🌿</span><span class="float f2">🍅</span><span class="float f3">🌿</span><span class="float f4">🧄</span>
+    </section>
+
+    <div class="gingham"></div>
+
+    <!-- MENU -->
+    <section id="menu" class="section reveal">
+      <p class="script dark">Il Menù</p>
+      <h2>Nasze pizze</h2>
+      <p class="section-sub">Pizza 32 cm. Większa 42 cm: +12 zł.</p>
+      <div class="menu-grid" id="menu-grid"></div>
+      <p class="note">Dodatki: +4 zł (szynka, pieczarki, oliwki, rukola, cebula) · +6 zł (prosciutto, burrata, ’nduja)</p>
+    </section>
+
+    <!-- JAK ROBIMY -->
+    <section id="jak-robimy" class="band">
+      <div class="section reveal">
+        <p class="script light">La nostra ricetta</p>
+        <h2 class="light">Jak robimy pizzę</h2>
+        <div class="steps">
+          <div class="step"><span class="step-icon">🌾</span><b>1. Ciasto</b><p>Mąka, woda, sól, odrobina drożdży. Dojrzewa 48 godzin w chłodzie.</p></div>
+          <div class="step"><span class="step-icon">🍅</span><b>2. Sos</b><p>Pomidory San Marzano zgniecione ręcznie, szczypta soli i bazylia.</p></div>
+          <div class="step"><span class="step-icon">🧀</span><b>3. Dodatki</b><p>Świeża mozzarella i sezonowe składniki od sprawdzonych dostawców.</p></div>
+          <div class="step"><span class="step-icon">🔥</span><b>4. Piec</b><p>Około 90 sekund w piecu opalanym drewnem, w bardzo wysokiej temperaturze.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section id="galeria" class="section reveal">
+      <p class="script dark">La galleria</p>
+      <h2>Z naszej kuchni</h2>
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <div class="flag-wave"></div>
+
+    <!-- O NAS -->
+    <section id="o-nas" class="section-alt">
+      <div class="section reveal">
+        <p class="script dark">Chi siamo</p>
+        <h2>O nas</h2>
+        <div class="about">
+          <p>Gallak Pizza to rodzinna pizzeria w sercu Łęcznej. Wierzymy, że dobra pizza to prosty przepis: mąka, woda, sól, drożdże, czas i dobre dodatki.</p>
+          <p>Ciasto przygotowujemy codziennie rano i zostawiamy do powolnego dojrzewania. Pieczemy w wysokiej temperaturze, dzięki czemu brzegi są lekko przypieczone, a środek miękki i aromatyczny.</p>
+          <ul class="features">
+            <li>🔥 Piec opalany drewnem</li>
+            <li>🍅 Pomidory San Marzano</li>
+            <li>🧀 Świeża mozzarella</li>
+            <li>⏱ Ciasto dojrzewa 48 h</li>
+          </ul>
+          <p class="script big">Buon appetito!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAKT -->
+    <section id="kontakt" class="section reveal">
+      <p class="script dark">Vieni a trovarci</p>
+      <h2>Kontakt</h2>
+      <div class="contact-grid">
+        <div class="card">
+          <h3>Adres</h3>
+          <p>ul. Lubelska 12<br>21-010 Łęczna</p>
+          <h3>Telefon</h3>
+          <p><a href="tel:+48815550123">81 555 01 23</a></p>
+          <h3>E-mail</h3>
+          <p><a href="mailto:kontakt@gallakpizza.pl">kontakt@gallakpizza.pl</a></p>
+        </div>
+        <div class="card">
+          <h3>Godziny otwarcia</h3>
+          <table class="hours">
+            <tr><td>Poniedziałek – Czwartek</td><td>12:00 – 21:00</td></tr>
+            <tr><td>Piątek – Sobota</td><td>12:00 – 23:00</td></tr>
+            <tr><td>Niedziela</td><td>13:00 – 21:00</td></tr>
+          </table>
+          <h3>Dostawa</h3>
+          <p>Łęczna i okolice. Minimalne zamówienie 40 zł, dostawa 7 zł.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="gingham"></div>
+  <footer>
+    <p class="script light">Gallak Pizza</p>
+    <p>© <span id="year"></span> Gallak Pizza · Łęczna</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
